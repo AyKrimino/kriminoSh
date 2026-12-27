@@ -1,8 +1,7 @@
-#include <stdio.h>
-#include <stdlib.h>
+#include "shell.h"
 
 int main(void) {
-    printf("hello world");
+    shell_loop();
 
     return EXIT_SUCCESS;
 }
